@@ -1,5 +1,5 @@
-public class Canciones {
+public class Peliculas {
     public static void main(String[] args) {
-        System.out.println("La musica es buena para la salud");
+        System.out.println("Algunas gustan otras no");
     }
 }
